@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 
-let cartData = JSON.parse(localStorage.getItem("cartData")) || []
+let cartData = JSON.parse(localStorage.getItem("cartData")) || [];
 
 let CartSlice = createSlice({
     name: "cart",

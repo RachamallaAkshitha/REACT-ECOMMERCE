@@ -5,6 +5,8 @@ import { Increment,Decrement } from "../Redux/CartSlice";
 export const Cart = () => {
     let cartData = useSelector(state => state.cart)
     const dispatch=useDispatch()
+    // console.log(cartData, Array.isArray(cartData));
+
 
     return (
         <>
@@ -45,7 +47,6 @@ export const Cart = () => {
 
                 ))}
             </div>
-
 
         </>
     )

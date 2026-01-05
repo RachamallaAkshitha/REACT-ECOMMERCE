@@ -22,7 +22,7 @@
 
 
 import { createContext } from "react"
-import { Child } from "./child";
+import { Child } from "./Child";
 
 export const dataContext = createContext();
 

@@ -6,8 +6,8 @@ export const Products = () => {
     return (
         <>
             <h1 className="text-center bg-light">This is Products Page</h1>
-            {/* <ProductsData/> */}
-            <ProductsRedux/>
+            <ProductsData/>
+             {/* <ProductsRedux/> */}
         </>
     )
 }
