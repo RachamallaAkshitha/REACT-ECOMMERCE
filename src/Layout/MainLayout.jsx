@@ -10,7 +10,7 @@ import { AppRouter } from "../Router/AppRouter";
 export const MainLayout = () => {
 
   let location=useLocation()
-  let hideComponent=['/','/Signup','/Login']
+  let hideComponent=['/Signup','/Login']
   let componentView=hideComponent.includes(location.pathname)
 
 

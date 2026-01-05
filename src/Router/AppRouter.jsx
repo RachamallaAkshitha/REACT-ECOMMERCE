@@ -11,8 +11,8 @@ import SingleProduct from "../Features/ProductList/SingleProduct";
 export const AppRouter = () => {
   return (
     <Routes>
-      <Route path="/" element={<UserForm />} />
-      <Route path="/Home" element={<Home />} />
+      {/* <Route path="/" element={<UserForm />} /> */}
+      <Route path="/" element={<Home />} />
       <Route path="/Products" element={<Products />} />
       <Route path="/Cart" element={<Cart />} />
       <Route path="products/:id" element={<SingleProduct/>} />
